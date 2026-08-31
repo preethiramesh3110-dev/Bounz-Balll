@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    color: white;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* LOGIN */
+
+.login-box {
+    width: 380px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.login-box h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    margin-bottom: 25px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.login-box button {
+    width: 100%;
+    margin-top: 15px;
+    background: #00e5ff;
+    color: #111;
+}
+
+#loginMessage {
+    color: #ff7675;
+    margin-top: 15px;
+}
+
+
+/* HOME */
+
+.home-box {
+    text-align: center;
+    width: 700px;
+}
+
+.home-box h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.home-box h2 {
+    margin-bottom: 30px;
+}
+
+.levels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.levels button {
+    min-height: 90px;
+    background: #00e5ff;
+    color: #111;
+}
+
+.levels button:nth-child(2) {
+    background: #00ff9d;
+}
+
+.levels button:nth-child(3) {
+    background: #ffe66d;
+}
+
+.levels button:nth-child(4) {
+    background: #ff9f43;
+}
+
+.levels button:nth-child(5) {
+    background: #ff6b6b;
+}
+
+.levels small {
+    font-weight: normal;
+}
+
+.settings-btn {
+    margin-top: 30px;
+    background: white;
+    color: #222;
+}
+
+
+/* GAME */
+
+#gamePage {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 25px;
+    position: relative;
+}
+
+.game-header {
+    width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.game-header h2 {
+    font-size: 25px;
+}
+
+#gameCanvas {
+    background: #101820;
+    border: 8px solid white;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.4);
+}
+
+.controls {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.controls button {
+    width: 180px;
+    background: white;
+    color: #222;
+}
+
+.keyboard-info {
+    margin-top: 10px;
+}
+
+
+/* GAME OVER */
+
+.game-over {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-over-box {
+    background: #1d2635;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.game-over-box h1 {
+    margin-bottom: 15px;
+}
+
+.game-over-box p {
+    margin-bottom: 25px;
+}
+
+.game-over-box button {
+    margin: 5px;
+    background: white;
+}
+
+
+/* SETTINGS */
+
+.settings-box {
+    width: 450px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.settings-box h1 {
+    margin-bottom: 30px;
+}
+
+.settings-box h3 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.settings-box button {
+    background: white;
+    color: #222;
+    margin: 5px;
+}
+
+.colors .red {
+    background: red;
+    color: white;
+}
+
+.colors .blue {
+    background: blue;
+    color: white;
+}
+
+.colors .green {
+    background: green;
+    color: white;
+}
+
+.colors .yellow {
+    background: yellow;
+    color: black;
+}
+
+.colors .purple {
+    background: purple;
+    color: white;
+}
+
+.back-btn {
+    margin-top: 25px;
+    width: 150px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    #gameCanvas {
+        width: 95%;
+        height: auto;
+    }
+
+    .game-header {
+        width: 95%;
+    }
+
+    .home-box {
+        width: 90%;
+    }
+
+    .levels {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
